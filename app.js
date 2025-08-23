@@ -544,3 +544,211 @@
 // else{
 //     console.log("Invalid Time");
 // }
+
+
+// ////// chapter 9/10/////////////
+
+// var arr = [];
+
+// var arr2 = [{}];
+
+// var fruits = ["Apple","Mango","Banana"];
+// var number = [2,4,6,8,];
+// var booleanArr = [true,false,true,true];
+// var mixArr = ["Muhammad Yaseen" , 19 , true , undefined, null,];
+
+// var arrQualification = ["SSC","HSC","BCS","BS","BCOM","MS","M.Phil.","PhD"];
+
+// document.writeln("<h2>Qualification</h2>");
+// document.writeln(arrQualification );
+
+// var std = ["Yaseen","Ali","Hassan"];
+// var score = [480 , 380 , 330];
+// var total = 500;
+
+// document.writeln("Score of " , std[0] , " is " , score[0],". Percentage; " + (score[0]*100)/total,"% <br/>");
+// document.writeln("Score of " , std[1] , " is " , score[1],". Percentage; " + (score[1]*100)/total,"% <br/>");
+// document.writeln("Score of " , std[2] , " is " , score[2],". Percentage; " + (score[2]*100)/total,"%");
+
+// var colorName = ["red","blue","green","yellow","orange"];
+// console.log(colorName);
+
+// var addColor = prompt("Which color you want to add at the begning of the Array");
+// colorName.unshift(addColor); // unshift add karta hai start of the array
+// console.log(colorName);
+// var addColorEnd = prompt("Which Color u want to add at the end of the array");
+// colorName.push(addColorEnd);
+// console.log(colorName);
+// var add1ColorBeg = prompt("Which 1 color You want to add at the begning of the array");
+// var add2ColorBeg = prompt("Which 2 color You want to add at the begning of the array");
+// colorName.unshift(add1ColorBeg,add2ColorBeg);
+// console.log(colorName);
+// colorName.shift()
+// console.log(colorName);
+// colorName.pop
+
+// console.log(colorName);
+// var addindexColor = +prompt("Enter in which index u want to add Color");
+// var addColorName = prompt("Enter Color name");
+// colorName.splice(addindexColor,0,addColorName);
+// console.log(colorName);
+
+// var delIndexColor = +prompt("At Which index u want to delete Color");
+// var delCount = +prompt("How many Color u want to delete");
+// colorName.splice(delIndexColor,)
+// console.log(colorName);
+
+
+// var arr = [320,230,480,120];
+// console.log(arr);
+// arr.sort();
+// console.log(arr);
+
+// var citiesName = ["Karachi","Lohore","Islamabad","Peshawar","Quetta"];
+//  var slice = citiesName.slice(2,4);
+//  console.log(slice);
+ 
+// var array = ["This","is","my","cat"]
+// var join = array.join(" ")
+// console.log(join);
+
+
+// var arr = ["keyboard","mouse","Printer","monitor"];
+// document.writeln("<b>Devices: <br/>",arr.join(", ") ,"</b><br/>");
+
+// document.writeln("<b>out:</b> <br/>", arr.shift(),"<br/>");
+// document.writeln("<b>out:</b> <br/>", arr.shift(),"<br/>");
+// document.writeln("<b>out:</b> <br/>", arr.shift(),"<br/>");
+// document.writeln("<b>out:</b> <br/>", arr.shift(),"<br/>");
+
+
+
+// var arr = ["keyboard","mouse","Printer","monitor"];
+// document.writeln("<b>Devices: <br/>",arr.join(", ") ,"</b><br/>");
+
+// document.writeln("<b>out:</b> <br/>", arr.pop(),"<br/>");
+// document.writeln("<b>out:</b> <br/>", arr.pop(),"<br/>");
+// document.writeln("<b>out:</b> <br/>", arr.pop(),"<br/>");
+// document.writeln("<b>out:</b> <br/>", arr.pop(),"<br/>");
+
+
+
+// var phoneCompany = ["Apple","Samsung","Motorola","Nokia","Sony","Haier"];
+// document.writeln("<select name='PhoneManufactor' id='phone'>,<option selected disabled >Select your phone:</option>,<option value='Apple'>"+phoneCompany.shift()+"</option>,<option value='Samsung'>"+phoneCompany.shift()+"</option>,<option value='Motorola'>"+phoneCompany.shift()+"</option>,<option value='Nokia'>"+phoneCompany.shift()+"</option>, <option value='sony'>"+phoneCompany.shift()+"</option>,<option value='Haier'>"+phoneCompany.shift()+"</option></select>");
+// var brands = ["Apple","Samsung","Motorola","Nokia","Sony","Haier"];
+        
+// document.writeln("<select name='phone'><option selected disabled>Select Phones</option>,<option value='Apple'>",brands.shift() ,"</option>","<option value='Apple'>",brands.shift() ,"</option>","<option value='Apple'>",brands.shift() ,"</option>","<option value='Apple'>",brands.shift() ,"</option>","<option value='Apple'>",brands.shift() ,"</option>","<option value='Apple'>",brands.shift() ,"</option>","</select>")
+
+/////////Task 1 //////////
+
+// var arr = [[]];
+
+// var array = [[0,1,2,3],[1,0,1,2],[2,1,0,1]];
+// console.log(array);
+
+// for(var i = 0; i <= 10; i++){
+//     console.log(i);
+// }
+
+// var tableNum = +prompt("Enter a table Number");
+// var tableCount = +prompt("Enter a table Count Number");
+// for(var i = tableNum; i <= tableNum; i++ ){
+//     for(j=1; j <= tableCount; j++){
+//         console.log(i + " x " + j + " = " + i*j);
+//     }
+// }
+
+// var fruits = ["Apple","Mango","Banana","Orange","strawberry"];
+// for(var i = 0; i < fruits.length; i++){
+//     document.writeln(fruits[i] , "<br/>" ,"Element at index " + i , " is ",fruits[i] , "<br/>");
+// }
+
+/// task 6 /// 
+// a) Counting 
+
+// document.writeln("<h3>Counting</h3>");
+// for(var i = 1; i <= 15; i++){
+//     document.writeln(i);
+// }
+// document.writeln("<h3>Reverse Counting</h3>");
+// for(var i = 10; i >= 1; i--){
+//     document.writeln(i);
+// }
+// document.writeln("<h3>Even</h3>");
+
+// for(var i = 0; i <= 20; i++){
+//     if(i % 2 === 0){
+//         document.writeln(i)
+//     }
+// }
+
+// document.writeln("<h3>Odd</h3>");
+
+// for(var i = 0; i <= 20; i++){
+//     if(i % 2 !== 0){
+//         document.writeln(i)
+//     }
+// }
+// document.writeln("<h3>Series</h3>");
+
+// for(var i = 2; i <= 20; i++){
+//     if(i % 2 === 0){
+//         document.writeln(i+"k")
+//     }
+// }
+
+/// task 7 ///////
+
+// var items = ["cake", "apple pie", "cookie", "chips", "patties"]
+// var userSerch = prompt("Wellcome to yaseen bakery what do u want to order Sir/Ma'am?")
+// var flag = false;
+
+// for(var i =0; i < items.length; i++){
+//     if(userSerch === items[i]){
+//         // document.writeln(userSerch + " is available at index ", i , " in our Bakery");
+//         flag = true;
+//         break;
+//     }
+// }
+// if(flag){
+//         document.writeln(userSerch + " is available at index ", i , " in our Bakery");
+// }else{
+//     document.writeln("We are sorry. ", userSerch ," is not available in our bakery");
+// }
+//      TASK NO 8
+
+// var numbers = [24,53,78,91,12];
+// var largeNumber = numbers[0];
+
+// document.writeln("<b>Array items: </b> ",numbers , "<br/>")
+
+// for(var i = 0; i < numbers.length; i++){
+//     if(numbers[i] > largeNumber){
+//         largeNumber = numbers[i];
+//     }
+// }
+// document.writeln("<b> Large Number is " , largeNumber , "</b>");
+
+
+//      TASK NO 9
+
+// var numbers = [23,53,78,91,12];
+// var smallNumber = numbers[0];
+
+// document.writeln("<b>Array items: </b> ",numbers , "<br/>")
+
+// for(var i = 0; i < numbers.length; i++){
+//     if(numbers[i] < smallNumber){
+//         smallNumber = numbers[i];
+//     }
+// }
+// document.writeln("<b> Small number is " , smallNumber , " </b>");
+
+
+//      TASK NO 10
+
+// for(var i = 1; i <= 100; i++){
+//     if(i % 5 === 0){
+//         document.writeln(i + ", ");
+//     }
+// }
